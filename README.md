@@ -15,6 +15,10 @@ Or download `index.html` and open it in a browser. One file, no install, no netw
 | ![Frostglass, the frozen region](screenshots/frostglass.png) | ![Overgrowth, where everything grows back](screenshots/overgrowth.png) |
 | ![The line map with its seven regions](screenshots/line-map.png) | ![The upgrade tree](screenshots/upgrade-tree.png) |
 
+## Inspiration
+
+Cinderline is inspired by [Trainatic](https://store.steampowered.com/app/3208560/Trainatic/), an incremental train game on Steam.
+
 ## Controls
 
 | | Mouse and keyboard | Touch |
